@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Toss App</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            margin-top: 100px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        h2 {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Coin Toss App</h1>
+    <button onclick="tossCoin()">Toss Coin</button>
+    <h2 id="result">Result will appear here</h2>
+
+    <script>
+        function tossCoin() {
+            let random = Math.random();
+            let result;
+
+            if (random < 0.5) {
+                result = "Heads";
+            } else {
+                result = "Tails";
+            }
+
+            document.getElementById("result").innerText = result;
+        }
+    </script>
+
+</body>
+</html>

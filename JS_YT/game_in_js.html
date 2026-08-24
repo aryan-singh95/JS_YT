@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAME IN JS</title>
+</head>
+<body>
+    <script>
+        //Exercise 1: Guess the number 
+        // prize Amount: Rs 5000 amazon voucher
+        ////let number=0 //Genrate random number here
+        ////let chance=0
+        // keep asking for the number untill the correct number is gussed
+        // increment the chance variable
+        // Eventually after the game is over, display the (100- Number of chances)and the actual number
+        // solution 
+
+        console.log("You are in js pradict game");//game name
+        let x=Math.floor(Math.random()*100); // for random number
+        // // console.log(x)
+        let chance=1;
+        let your=prompt("Enter your guess number")
+        
+        //help
+        let y = prompt("if you need help call 1");
+        if (y==1){
+            console.log(x)
+        }
+        while (x != your){
+        console.log("Wrrong")
+        console.log('Try again !!!')
+        let your=prompt("Enter your guess number")
+        chance+=1
+        if (x>your){
+            console.log("Increase you pradict number")
+        }else if(x<your){
+            console.log("Decrease your number")
+        }
+        }
+        if (x==user){
+            console.log("Conngrats you won your pradict number is same")
+            console.log("           You are won")
+            console.log("your total Attempts is "+chance)
+        }
+       if (chance <=10){
+        console.log("nice try")
+       }
+    </script>
+</body>
+</html>
